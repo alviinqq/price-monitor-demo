@@ -5905,7 +5905,90 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-03",
+   "prices": {
+    "alfa": {
+     "hp-anc-300": {
+      "price": 461.99,
+      "in_stock": true
+     },
+     "ssd-1tb-nv": {
+      "price": 279.99,
+      "in_stock": true
+     },
+     "kb-mech-87": {
+      "price": 335.99,
+      "in_stock": true
+     },
+     "mon-27-qhd": {
+      "price": 1137.99,
+      "in_stock": true
+     },
+     "rt-ax3000": {
+      "price": 272.99,
+      "in_stock": false
+     },
+     "cam-4k-web": {
+      "price": 341.99,
+      "in_stock": true
+     }
+    },
+    "voltix": {
+     "hp-anc-300": {
+      "price": 436.99,
+      "in_stock": true
+     },
+     "ssd-1tb-nv": {
+      "price": 299.99,
+      "in_stock": true
+     },
+     "kb-mech-87": {
+      "price": 328.99,
+      "in_stock": true
+     },
+     "mon-27-qhd": {
+      "price": 1192.99,
+      "in_stock": true
+     },
+     "rt-ax3000": {
+      "price": 263.99,
+      "in_stock": true
+     },
+     "cam-4k-web": {
+      "price": 395.99,
+      "in_stock": true
+     }
+    },
+    "mediaplus": {
+     "hp-anc-300": {
+      "price": 449.99,
+      "in_stock": false
+     },
+     "ssd-1tb-nv": {
+      "price": 289.99,
+      "in_stock": true
+     },
+     "kb-mech-87": {
+      "price": 329.99,
+      "in_stock": true
+     },
+     "mon-27-qhd": {
+      "price": 1184.99,
+      "in_stock": true
+     },
+     "rt-ax3000": {
+      "price": 281.99,
+      "in_stock": true
+     },
+     "cam-4k-web": {
+      "price": 394.99,
+      "in_stock": true
+     }
+    }
+   }
   }
  ],
- "updated_at": "2026-12-02T02:30:41+00:00"
+ "updated_at": "2026-12-03T07:21:20+00:00"
 }
